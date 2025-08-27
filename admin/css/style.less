@@ -1,0 +1,109 @@
+/* Warna tema */
+@primary-color: #3498db; /* Biru cerah */
+@secondary-color: #2ecc71; /* Hijau mint */
+@accent-color: #f1c40f; /* Kuning cerah */
+@background-color: #f1efec; /* Abu terang */
+@text-color: #502c4b; /* Abu gelap */
+
+ul,
+li {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+/* Tombol Sosial */
+.btn {
+	text-transform: none;
+	background-color: @primary-color;
+	color: #fff;
+	border: none;
+}
+.btn-social>:first-child {
+	width: 42px;
+	line-height: 46px;
+}
+.btn-social {
+	padding-left: 58px;
+	background-color: @secondary-color;
+	color: #fff;
+}
+
+/* Tombol Lingkaran */
+.btn-circle {
+	width: 30px;
+	height: 30px;
+	padding: 6px 0;
+	border-radius: 15px;
+	text-align: center;
+	font-size: 12px;
+	line-height: 1.428571429;
+	background-color: @accent-color;
+	color: #fff;
+}
+
+/* Desain Chart */
+.chart-dot-list li:before {
+	content: '';
+	height: 12px;
+	width: 12px;
+	margin-right: 6px;
+	display: inline-block;
+	background: @text-color;
+	border-radius: 50%;
+}
+.chart-dot-list li.a1:before {
+	background: #e74c3c; /* Merah terang */
+}
+.chart-dot-list li.a2:before {
+	background: @secondary-color; /* Hijau mint */
+}
+.chart-dot-list li.a3:before {
+	background: @accent-color; /* Kuning cerah */
+}
+
+/* Komponen */
+.page-title {
+	padding-bottom: 15px;
+	margin-bottom: 20px;
+	border-bottom: 1px solid @background-color;
+	color: @text-color;
+}
+
+.brand {
+	background: @primary-color;
+	.logo {
+		padding: 20px;
+		img {
+			height: 20px;
+		}
+	}
+	.menu-btn {
+		background: darken(@primary-color, 10%);
+		color: #fff;
+		padding: 20px 20px;
+	}
+	.ts-profile-nav li a {
+		color: #fff;
+		background: darken(@primary-color, 10%);
+	}
+}
+
+/* Sidebar */
+.ts-sidebar {
+	background: @text-color;
+	.ts-sidebar-search {
+		background: lighten(@text-color, 10%);
+		color: #fff;
+	}
+}
+
+.ts-sidebar-menu a {
+	color: #fff;
+	&:hover {
+		background: @secondary-color;
+	}
+}
+.ts-sidebar-menu .open > a {
+	background: @accent-color;
+}
